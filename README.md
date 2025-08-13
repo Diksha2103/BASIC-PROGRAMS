@@ -1,2 +1,2 @@
 # BASIC-PROGRAMS
-Basic program in C, python 
+Basic program in C
